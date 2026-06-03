@@ -1,0 +1,6 @@
+source;share\delta_sim_ros2\hook\cmake_prefix_path.ps1
+source;share\delta_sim_ros2\hook\cmake_prefix_path.bat
+source;share\delta_sim_ros2\hook\cmake_prefix_path.dsv
+source;share/delta_sim_ros2/local_setup.bat
+source;share/delta_sim_ros2/local_setup.dsv
+source;share/delta_sim_ros2/local_setup.ps1

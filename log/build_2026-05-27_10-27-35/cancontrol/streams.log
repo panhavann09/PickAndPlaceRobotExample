@@ -1,0 +1,21 @@
+[0.156s] Invoking command in 'D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\build\cancontrol': VIRTUAL_ENV_PROMPT=(venv) C:\Program Files\MATLAB\R2025b\bin\win64\cmake\bin\cmake.EXE --build D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\build\cancontrol -- -j16 -l16
+[0.281s] ninja: no work to do.
+[0.281s] Invoked command in 'D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\build\cancontrol' returned '0': VIRTUAL_ENV_PROMPT=(venv) C:\Program Files\MATLAB\R2025b\bin\win64\cmake\bin\cmake.EXE --build D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\build\cancontrol -- -j16 -l16
+[0.406s] Invoking command in 'D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\build\cancontrol': VIRTUAL_ENV_PROMPT=(venv) C:\Program Files\MATLAB\R2025b\bin\win64\cmake\bin\cmake.EXE --install D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\build\cancontrol
+[0.422s] -- Install configuration: "Release"
+[0.469s] -- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/lib/cancontrol/canControl.exe
+[0.469s] -- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/ament_index/resource_index/package_run_dependencies/cancontrol
+[0.469s] -- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/ament_index/resource_index/parent_prefix_path/cancontrol
+[0.484s] -- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/cancontrol/environment/ament_prefix_path.bat
+[0.500s] -- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/cancontrol/environment/ament_prefix_path.dsv
+[0.516s] -- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/cancontrol/environment/path.bat
+[0.516s] -- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/cancontrol/environment/path.dsv
+[0.531s] -- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/cancontrol/local_setup.bat
+[0.547s] -- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/cancontrol/local_setup.dsv
+[0.547s] -- Installing: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/cancontrol/package.dsv
+[0.547s] -- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/ament_index/resource_index/packages/cancontrol
+[0.562s] -- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/cancontrol/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.562s] -- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/cancontrol/cmake/cancontrolConfig.cmake
+[0.562s] -- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/cancontrol/cmake/cancontrolConfig-version.cmake
+[0.562s] -- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/cancontrol/package.xml
+[0.578s] Invoked command in 'D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\build\cancontrol' returned '0': VIRTUAL_ENV_PROMPT=(venv) C:\Program Files\MATLAB\R2025b\bin\win64\cmake\bin\cmake.EXE --install D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\build\cancontrol

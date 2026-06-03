@@ -1,0 +1,6 @@
+source;share\cancontrol\hook\cmake_prefix_path.ps1
+source;share\cancontrol\hook\cmake_prefix_path.bat
+source;share\cancontrol\hook\cmake_prefix_path.dsv
+source;share/cancontrol/local_setup.bat
+source;share/cancontrol/local_setup.dsv
+source;share/cancontrol/local_setup.ps1

@@ -1,0 +1,6 @@
+clc
+clear
+
+w = webcam(1, 'Resolution', '320x240');
+
+preview

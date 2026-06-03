@@ -1,0 +1,146 @@
+[0/1] Re-running CMake...
+-- Building for ROS 2 Jazzy
+-- Found ament_cmake: 2.5.2 (C:/Program Files/MATLAB/R2025b/sys/ros2/win64/ros2/share/ament_cmake/cmake)
+-- Found ament_cmake_ros: 0.12.0 (C:/Program Files/MATLAB/R2025b/sys/ros2/win64/ros2/share/ament_cmake_ros/cmake)
+-- Found geometry_msgs: 5.3.5 (C:/Program Files/MATLAB/R2025b/sys/ros2/win64/ros2/share/geometry_msgs/cmake)
+-- Found rosidl_generator_c: 4.8.1 (C:/Program Files/MATLAB/R2025b/sys/ros2/win64/ros2/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.8.1 (C:/Program Files/MATLAB/R2025b/sys/ros2/win64/ros2/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rclcpp: 28.1.3 (C:/Program Files/MATLAB/R2025b/sys/ros2/win64/ros2/share/rclcpp/cmake)
+-- Found rmw_implementation_cmake: 7.3.1 (C:/Program Files/MATLAB/R2025b/sys/ros2/win64/ros2/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 9.0.0 (C:/Program Files/MATLAB/R2025b/sys/ros2/win64/ros2/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Configuring done
+-- Generating done
+-- Build files have been written to: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/build/delta_sim_ros2
+[1/26] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_utils.c.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[2/26] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_ext_param_default_tcp.c.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[3/26] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_mem_default.c.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[4/26] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_standard.c.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[5/26] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_ext_mode.c.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\xcp_ext_mode.c(88): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\xcp_ext_mode.c(106): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[6/26] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_ext_common.c.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[7/26] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp.c.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[8/26] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_platform_default.c.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[9/26] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_drv_rtiostream.c.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[10/26] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_calibration.c.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[11/26] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_ext_classic_trigger.c.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[12/26] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_daq.c.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[13/26] Building C object CMakeFiles\delta_sim_ros2.dir\src\rtiostream_tcpip.c.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1232): warning C4996: 'strerror': This function or variable may be unsafe. Consider using strerror_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1244): warning C4996: 'strerror': This function or variable may be unsafe. Consider using strerror_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1255): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1263): warning C4996: 'strerror': This function or variable may be unsafe. Consider using strerror_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1271): warning C4996: 'strerror': This function or variable may be unsafe. Consider using strerror_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1278): warning C4996: 'strerror': This function or variable may be unsafe. Consider using strerror_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1485): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1518): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1535): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1580): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1594): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1608): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1699): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[14/26] Building CXX object CMakeFiles\delta_sim_ros2.dir\src\rt_nonfinite.cpp.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[15/26] Building CXX object CMakeFiles\delta_sim_ros2.dir\src\rtGetInf.cpp.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[16/26] Building CXX object CMakeFiles\delta_sim_ros2.dir\src\rtGetNaN.cpp.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[17/26] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_fifo.c.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[18/26] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_frame_tcp.c.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[19/26] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_transport.c.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[20/26] Building CXX object CMakeFiles\delta_sim_ros2.dir\src\slros2_multi_threaded_executor.cpp.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[21/26] Building CXX object CMakeFiles\delta_sim_ros2.dir\src\main.cpp.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[22/26] Building CXX object CMakeFiles\delta_sim_ros2.dir\src\slros2_initialize.cpp.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\include\delta_sim_ros2\slros_msgconvert_utils.h(177): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\include\delta_sim_ros2\slros_msgconvert_utils.h(695): note: see reference to function template instantiation 'int slros::setReceivedAndCurrentLengths<uint8_T[128],BusInfoType,MsgType>(const BusType (&),BusInfoType &,const MsgType &,const slros::ROSPropertyWarnStatus &)' being compiled
+        with
+        [
+            BusInfoType=SL_Bus_ROSVariableLengthArrayInfo,
+            MsgType=std::basic_string<char,std::char_traits<char>,std::allocator<char>>,
+            BusType=uint8_T [128]
+        ]
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\include\delta_sim_ros2\slros_busmsg_conversion.cpp(100): note: see reference to function template instantiation 'void convertToBusVariablePrimitiveArray<uint8_T[128],SL_Bus_ROSVariableLengthArrayInfo,std::basic_string<char,std::char_traits<char>,std::allocator<char>>>(BusType (&),BusInfoType &,const MsgType &,const slros::ROSPropertyWarnStatus &)' being compiled
+        with
+        [
+            BusType=uint8_T [128],
+            BusInfoType=SL_Bus_ROSVariableLengthArrayInfo,
+            MsgType=std::basic_string<char,std::char_traits<char>,std::allocator<char>>
+        ]
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\include\delta_sim_ros2\slros_msgconvert_utils.h(177): warning C4267: 'initializing': conversion from 'size_t' to 'const int', possible loss of data
+[23/26] Building CXX object CMakeFiles\delta_sim_ros2.dir\src\ros2nodeinterface.cpp.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\include\delta_sim_ros2\slros_msgconvert_utils.h(177): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\include\delta_sim_ros2\slros_msgconvert_utils.h(695): note: see reference to function template instantiation 'int slros::setReceivedAndCurrentLengths<uint8_T[128],BusInfoType,MsgType>(const BusType (&),BusInfoType &,const MsgType &,const slros::ROSPropertyWarnStatus &)' being compiled
+        with
+        [
+            BusInfoType=SL_Bus_ROSVariableLengthArrayInfo,
+            MsgType=std::basic_string<char,std::char_traits<char>,std::allocator<char>>,
+            BusType=uint8_T [128]
+        ]
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\include\delta_sim_ros2\slros_busmsg_conversion.cpp(100): note: see reference to function template instantiation 'void convertToBusVariablePrimitiveArray<uint8_T[128],SL_Bus_ROSVariableLengthArrayInfo,std::basic_string<char,std::char_traits<char>,std::allocator<char>>>(BusType (&),BusInfoType &,const MsgType &,const slros::ROSPropertyWarnStatus &)' being compiled
+        with
+        [
+            BusType=uint8_T [128],
+            BusInfoType=SL_Bus_ROSVariableLengthArrayInfo,
+            MsgType=std::basic_string<char,std::char_traits<char>,std::allocator<char>>
+        ]
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\include\delta_sim_ros2\slros_msgconvert_utils.h(177): warning C4267: 'initializing': conversion from 'size_t' to 'const int', possible loss of data
+[24/26] Building CXX object CMakeFiles\delta_sim_ros2.dir\src\delta_sim_ros2.cpp.obj
+cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\delta_sim_ros2.cpp(208): warning C4244: '=': conversion from 'real_T' to 'uint64_t', possible loss of data
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\delta_sim_ros2.cpp(239): warning C4244: '=': conversion from 'real_T' to 'uint64_t', possible loss of data
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\include\delta_sim_ros2\slros_msgconvert_utils.h(177): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\include\delta_sim_ros2\slros_msgconvert_utils.h(695): note: see reference to function template instantiation 'int slros::setReceivedAndCurrentLengths<uint8_T[128],BusInfoType,MsgType>(const BusType (&),BusInfoType &,const MsgType &,const slros::ROSPropertyWarnStatus &)' being compiled
+        with
+        [
+            BusInfoType=SL_Bus_ROSVariableLengthArrayInfo,
+            MsgType=std::basic_string<char,std::char_traits<char>,std::allocator<char>>,
+            BusType=uint8_T [128]
+        ]
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\include\delta_sim_ros2\slros_busmsg_conversion.cpp(100): note: see reference to function template instantiation 'void convertToBusVariablePrimitiveArray<uint8_T[128],SL_Bus_ROSVariableLengthArrayInfo,std::basic_string<char,std::char_traits<char>,std::allocator<char>>>(BusType (&),BusInfoType &,const MsgType &,const slros::ROSPropertyWarnStatus &)' being compiled
+        with
+        [
+            BusType=uint8_T [128],
+            BusInfoType=SL_Bus_ROSVariableLengthArrayInfo,
+            MsgType=std::basic_string<char,std::char_traits<char>,std::allocator<char>>
+        ]
+D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\include\delta_sim_ros2\slros_msgconvert_utils.h(177): warning C4267: 'initializing': conversion from 'size_t' to 'const int', possible loss of data
+[25/26] Linking CXX executable delta_sim_ros2.exe
+-- Install configuration: "RelWithDebInfo"
+-- Installing: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/lib/delta_sim_ros2/delta_sim_ros2.exe
+-- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/ament_index/resource_index/package_run_dependencies/delta_sim_ros2
+-- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/ament_index/resource_index/parent_prefix_path/delta_sim_ros2
+-- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/environment/ament_prefix_path.bat
+-- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/environment/ament_prefix_path.dsv
+-- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/environment/path.bat
+-- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/environment/path.dsv
+-- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/local_setup.bat
+-- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/local_setup.dsv
+-- Installing: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/package.dsv
+-- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/ament_index/resource_index/packages/delta_sim_ros2
+-- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/cmake/delta_sim_ros2Config.cmake
+-- Up-to-date: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/cmake/delta_sim_ros2Config-version.cmake
+-- Installing: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/package.xml

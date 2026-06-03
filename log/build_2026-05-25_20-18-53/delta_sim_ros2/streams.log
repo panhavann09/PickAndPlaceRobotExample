@@ -1,0 +1,112 @@
+[0.062s] Invoking command in 'D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\build\delta_sim_ros2': VIRTUAL_ENV_PROMPT=(venv) C:\Program Files\MATLAB\R2025b\bin\win64\cmake\bin\cmake.EXE D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2 -DALIAS_ROS2_TF2=1 -G Ninja -DCMAKE_INSTALL_PREFIX=D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\install
+[1.187s] -- The C compiler identification is MSVC 19.29.30159.0
+[1.562s] -- The CXX compiler identification is MSVC 19.29.30159.0
+[1.828s] -- Detecting C compiler ABI info
+[2.750s] -- Detecting C compiler ABI info - done
+[2.765s] -- Check for working C compiler: C:/Program Files (x86)/Microsoft Visual Studio/2019/Community/VC/Tools/MSVC/14.29.30133/bin/Hostx86/x64/cl.exe - skipped
+[2.781s] -- Detecting C compile features
+[2.797s] -- Detecting C compile features - done
+[2.843s] -- Detecting CXX compiler ABI info
+[3.312s] -- Detecting CXX compiler ABI info - done
+[3.328s] -- Check for working CXX compiler: C:/Program Files (x86)/Microsoft Visual Studio/2019/Community/VC/Tools/MSVC/14.29.30133/bin/Hostx86/x64/cl.exe - skipped
+[3.328s] -- Detecting CXX compile features
+[3.343s] -- Detecting CXX compile features - done
+[3.343s] -- Building for ROS 2 Jazzy
+[3.390s] -- Found ament_cmake: 2.5.2 (C:/Program Files/MATLAB/R2025b/sys/ros2/win64/ros2/share/ament_cmake/cmake)
+[4.281s] -- Found Python3: C:/Users/user/AppData/Roaming/MathWorks/MATLAB/R2025b/ros2/win64/venv/Scripts/python.exe (found version "3.10.6") found components: Interpreter 
+[5.078s] -- Found ament_cmake_ros: 0.12.0 (C:/Program Files/MATLAB/R2025b/sys/ros2/win64/ros2/share/ament_cmake_ros/cmake)
+[5.281s] -- Found geometry_msgs: 5.3.5 (C:/Program Files/MATLAB/R2025b/sys/ros2/win64/ros2/share/geometry_msgs/cmake)
+[5.828s] -- Found rosidl_generator_c: 4.8.1 (C:/Program Files/MATLAB/R2025b/sys/ros2/win64/ros2/share/rosidl_generator_c/cmake)
+[5.968s] -- Found rosidl_generator_cpp: 4.8.1 (C:/Program Files/MATLAB/R2025b/sys/ros2/win64/ros2/share/rosidl_generator_cpp/cmake)
+[6.218s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.437s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.968s] -- Found rclcpp: 28.1.3 (C:/Program Files/MATLAB/R2025b/sys/ros2/win64/ros2/share/rclcpp/cmake)
+[7.343s] -- Found rmw_implementation_cmake: 7.3.1 (C:/Program Files/MATLAB/R2025b/sys/ros2/win64/ros2/share/rmw_implementation_cmake/cmake)
+[7.406s] -- Found rmw_fastrtps_cpp: 9.0.0 (C:/Program Files/MATLAB/R2025b/sys/ros2/win64/ros2/share/rmw_fastrtps_cpp/cmake)
+[8.125s] -- Found FastRTPS: C:/Program Files/MATLAB/R2025b/sys/ros2/win64/ros2/include (Required is at least version "2.13") 
+[8.172s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[9.218s] -- Configuring done
+[9.578s] -- Generating done
+[9.640s] -- Build files have been written to: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/build/delta_sim_ros2
+[9.656s] Invoked command in 'D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\build\delta_sim_ros2' returned '0': VIRTUAL_ENV_PROMPT=(venv) C:\Program Files\MATLAB\R2025b\bin\win64\cmake\bin\cmake.EXE D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2 -DALIAS_ROS2_TF2=1 -G Ninja -DCMAKE_INSTALL_PREFIX=D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\install
+[9.656s] Invoking command in 'D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\build\delta_sim_ros2': VIRTUAL_ENV_PROMPT=(venv) C:\Program Files\MATLAB\R2025b\bin\win64\cmake\bin\cmake.EXE --build D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\build\delta_sim_ros2 -- -j16 -l16
+[9.812s] [1/23] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_utils.c.obj
+[9.812s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[10.078s] [2/23] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_ext_classic_trigger.c.obj
+[10.078s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[10.078s] [3/23] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_ext_param_default_tcp.c.obj
+[10.093s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[10.109s] [4/23] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_ext_common.c.obj
+[10.109s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[10.125s] [5/23] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_ext_mode.c.obj
+[10.125s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[10.125s] D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\xcp_ext_mode.c(88): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[10.125s] D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\xcp_ext_mode.c(106): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[10.218s] [6/23] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_drv_rtiostream.c.obj
+[10.218s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[10.234s] [7/23] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_mem_default.c.obj
+[10.234s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[10.250s] [8/23] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_platform_default.c.obj
+[10.250s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[10.484s] [9/23] Building C object CMakeFiles\delta_sim_ros2.dir\src\rtiostream_tcpip.c.obj
+[10.484s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[10.484s] D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1232): warning C4996: 'strerror': This function or variable may be unsafe. Consider using strerror_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[10.484s] D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1244): warning C4996: 'strerror': This function or variable may be unsafe. Consider using strerror_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[10.484s] D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1255): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[10.484s] D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1263): warning C4996: 'strerror': This function or variable may be unsafe. Consider using strerror_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[10.484s] D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1271): warning C4996: 'strerror': This function or variable may be unsafe. Consider using strerror_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[10.484s] D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1278): warning C4996: 'strerror': This function or variable may be unsafe. Consider using strerror_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[10.484s] D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1485): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[10.484s] D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1518): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[10.484s] D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1535): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[10.484s] D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1580): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[10.484s] D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1594): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[10.484s] D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1608): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[10.484s] D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\rtiostream_tcpip.c(1699): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[10.547s] [10/23] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp.c.obj
+[10.547s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[10.547s] [11/23] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_calibration.c.obj
+[10.547s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[10.578s] [12/23] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_transport.c.obj
+[10.593s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[10.593s] [13/23] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_standard.c.obj
+[10.593s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[10.593s] [14/23] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_fifo.c.obj
+[10.593s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[10.593s] [15/23] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_frame_tcp.c.obj
+[10.593s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[10.593s] [16/23] Building C object CMakeFiles\delta_sim_ros2.dir\src\xcp_daq.c.obj
+[10.593s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[13.875s] [17/23] Building CXX object CMakeFiles\delta_sim_ros2.dir\src\slros2_multi_threaded_executor.cpp.obj
+[13.875s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[16.953s] [18/23] Building CXX object CMakeFiles\delta_sim_ros2.dir\src\main.cpp.obj
+[16.953s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[16.968s] [19/23] Building CXX object CMakeFiles\delta_sim_ros2.dir\src\delta_sim_ros2_data.cpp.obj
+[16.968s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[17.078s] [20/23] Building CXX object CMakeFiles\delta_sim_ros2.dir\src\slros2_initialize.cpp.obj
+[17.078s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[17.328s] [21/23] Building CXX object CMakeFiles\delta_sim_ros2.dir\src\ros2nodeinterface.cpp.obj
+[17.328s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[17.656s] [22/23] Building CXX object CMakeFiles\delta_sim_ros2.dir\src\delta_sim_ros2.cpp.obj
+[17.656s] cl : Command line warning D9002 : ignoring unknown option '-fpermissive'
+[17.656s] D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\src\delta_sim_ros2\src\delta_sim_ros2.cpp(56): warning C4244: '=': conversion from 'real_T' to 'uint64_t', possible loss of data
+[18.422s] [23/23] Linking CXX executable delta_sim_ros2.exe
+[18.422s] Invoked command in 'D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\build\delta_sim_ros2' returned '0': VIRTUAL_ENV_PROMPT=(venv) C:\Program Files\MATLAB\R2025b\bin\win64\cmake\bin\cmake.EXE --build D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\build\delta_sim_ros2 -- -j16 -l16
+[18.500s] Invoking command in 'D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\build\delta_sim_ros2': VIRTUAL_ENV_PROMPT=(venv) C:\Program Files\MATLAB\R2025b\bin\win64\cmake\bin\cmake.EXE --install D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\build\delta_sim_ros2
+[18.515s] -- Install configuration: "RelWithDebInfo"
+[18.547s] -- Installing: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/lib/delta_sim_ros2/delta_sim_ros2.exe
+[18.562s] -- Installing: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/ament_index/resource_index/package_run_dependencies/delta_sim_ros2
+[18.562s] -- Installing: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/ament_index/resource_index/parent_prefix_path/delta_sim_ros2
+[18.562s] -- Installing: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/environment/ament_prefix_path.bat
+[18.562s] -- Installing: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/environment/ament_prefix_path.dsv
+[18.562s] -- Installing: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/environment/path.bat
+[18.562s] -- Installing: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/environment/path.dsv
+[18.562s] -- Installing: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/local_setup.bat
+[18.578s] -- Installing: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/local_setup.dsv
+[18.578s] -- Installing: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/package.dsv
+[18.578s] -- Installing: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/ament_index/resource_index/packages/delta_sim_ros2
+[18.578s] -- Installing: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/cmake/ament_cmake_export_include_directories-extras.cmake
+[18.593s] -- Installing: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/cmake/delta_sim_ros2Config.cmake
+[18.593s] -- Installing: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/cmake/delta_sim_ros2Config-version.cmake
+[18.593s] -- Installing: D:/Master/Mechatronic/matlab/PickAndPlaceRobotExample/PickAndPlaceRobotExample/install/share/delta_sim_ros2/package.xml
+[18.593s] Invoked command in 'D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\build\delta_sim_ros2' returned '0': VIRTUAL_ENV_PROMPT=(venv) C:\Program Files\MATLAB\R2025b\bin\win64\cmake\bin\cmake.EXE --install D:\Master\Mechatronic\matlab\PickAndPlaceRobotExample\PickAndPlaceRobotExample\build\delta_sim_ros2
